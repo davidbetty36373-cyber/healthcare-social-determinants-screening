@@ -1,1 +1,1 @@
-# Healthcare Social Determinants Screening
+Create an assessment platform to identify and address social determinants affecting patient health. The smart contract manages SDOH screening programs, patient assessments across housing/food/transportation/health literacy domains, resource referral coordination, community partnerships, and outcome measurement tracking for improved health equity.
